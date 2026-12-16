@@ -1,4 +1,4 @@
-merge conflict attempt 2
+merge trial
 Attempting
 - Trying the workflow
 - change 2
